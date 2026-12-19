@@ -1034,7 +1034,7 @@ class SpeciationSolver(Speciation):
                 difference = additionTotalConcs - totalConcs[i - 1]
                 concsIncreased = difference >= 0
 
-                initialGuess[concsIncreased] += difference[concsIncreased]
+                initialGuess[concsIncreased] += 0 * difference[concsIncreased]
                 initialGuess[~concsIncreased] *= (
                     totalConcs[i][~concsIncreased] / totalConcs[i - 1][~concsIncreased]
                 )
